@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-easc",
   "workflow": "Crawler",
-  "run_id": "52613116017",
+  "run_id": "52834297387",
   "run_attempt": "1",
-  "source_revision": "ecbdaeeae2488a312bea718ccee0a4a801f40a50",
+  "source_revision": "66d58d5ed82e7e90179af76e3444f2cad2a838f8",
   "crawler": "bundle exec relaton-fetch easc",
-  "crawled_at": "2026-12-29T21:03:34Z"
+  "crawled_at": "2026-12-30T20:32:47Z"
 }
